@@ -1,2 +1,5 @@
+# Camera
+ro.camera.disableJpegR=true
+
 # Xiaomi
 ro.product.mod_device=vermeer_global
