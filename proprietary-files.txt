@@ -811,7 +811,6 @@ odm/lib64/libmialgo_video_colourkeeping.so
 odm/lib64/libmialgo_video_seg_depth.so
 odm/lib64/libmialgoengine.so
 odm/lib64/libmibokeh_845_video.so
-odm/lib64/libmiface.so
 odm/lib64/libmiocr.so
 odm/lib64/libmiphone_capture_bokeh.so
 odm/lib64/libmiphone_preview_bokeh.so
@@ -916,7 +915,6 @@ vendor/lib64/libsynx.so
 vendor/lib64/libthreadutils.so
 vendor/lib64/vendor.xiaomi.hardware.aon-V1-ndk.so
 vendor/lib64/vendor.xiaomi.hardware.bgservice@1.0.so
-vendor/lib64/vendor.xiaomi.hardware.miface@1.0.so
 vendor/lib64/vendor.xiaomi.hardware.quickcamera@1.0.so
 
 # Camera components
