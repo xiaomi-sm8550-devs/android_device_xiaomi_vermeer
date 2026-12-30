@@ -25,5 +25,6 @@ PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
 PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="missi-user 16 BP2A.250605.031.A3 OS3.0.306.0.WNKMIXM release-keys" \
     BuildFingerprint=POCO/vermeer_global/vermeer:16/BP2A.250605.031.A3/OS3.0.306.0.WNKMIXM:user/release-keys \
+    BuildSystemFingerprint=Xiaomi/missi/missi:16/BP2A.250605.031.A3/OS3.0.306.0.WNKMIXM:user/release-keys \
     DeviceProduct=vermeer \
     SystemName=vermeer_global
